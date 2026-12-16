@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Expo / Metro / Web builds
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment & secrets
+.env
+.env*.local
+**/.jwt_secret
+
+# Backend runtime & temp files
+koe_campgear_backend/.tmp/
+koe_campgear_backend/*.sqlite
+koe_campgear_backend/*.sqlite-journal
+koe_campgear_backend/*.sqlite-wal
+koe_campgear_backend/*.sqlite-shm
+
+# TypeScript
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
